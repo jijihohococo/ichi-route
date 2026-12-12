@@ -13,8 +13,12 @@
    "require": {
       "php": ">=7.3",
       "ext-reflection": "*",
-      "ext-json": "*",
-      "ext-pdo": "*"
+      "ext-json": "*"
+   },
+   "suggest": {
+      "ext-pdo": "Required for database route caching.",
+      "ext-redis": "Required for Redis route caching.",
+      "ext-memcached": "Required for Memcached route caching."
    },
    "autoload": {
         "psr-4": {
