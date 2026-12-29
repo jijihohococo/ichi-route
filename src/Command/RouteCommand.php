@@ -69,7 +69,6 @@ use JiJiHoHoCoCo\IchiRoute\Controller\BaseController;
 
 class " . $createdFile . " extends BaseController
 {
-
 	public function index()
 	{
 		//
@@ -109,7 +108,6 @@ use JiJiHoHoCoCo\IchiRoute\Controller\BaseController;
 
 class " . $createdFile . " extends BaseController
 {
-
 	public function index()
 	{
 		//
@@ -154,7 +152,6 @@ use JiJiHoHoCoCo\IchiRoute\Middleware\MainMiddleware;
 
 class " . $createdFile . " extends MainMiddleware
 {
-
 	public function handle()
 	{
 		return " . $next . "
